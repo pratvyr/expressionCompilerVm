@@ -1,0 +1,13 @@
+# recursive fibonacci + a while loop, just to prove both work
+fn fib(n) {
+    if (n < 2) { return n; }
+    return fib(n - 1) + fib(n - 2);
+}
+
+let i = 0;
+let total = 0;
+while (i < 10) {
+    total = total + fib(i);
+    i = i + 1;
+}
+total;
